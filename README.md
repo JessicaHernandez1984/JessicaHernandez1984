@@ -1,16 +1,30 @@
-## Hi there 👋
+# Good evening, I'm JessicaHernandez1984 ⌨️
 
-<!--
-**JessicaHernandez1984/JessicaHernandez1984** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · C & Linux
 
-Here are some ideas to get you started:
+> Hey there! Backend developer • SQL & PostgreSQL • Indonesian native, Finnish speaker • martial arts & espresso
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- `Dart`
+- `C#`
+- `Java`
+- `C`
+- `Rust`
+
+### Spoken languages
+
+- Speaks Serbian
+
+### These days
+
+- 🧪 Exploring testing
+- 🔨 Building a Rust rewrite of something
+- 📍 Around Madison, WI
+
+### Beyond code
+
+- Enjoys skateboarding
+- Always up for a good book recommendation
+
+_Have a good one!_
